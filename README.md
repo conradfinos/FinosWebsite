@@ -4,7 +4,7 @@ Conrad Finos's personal website: his story, IT and cybersecurity skills, work ex
 
 ## Files
 
-- `index.html`: page content. Edit the Projects, Notes & ideas, and About sections here.
+- `index.html`: page content. Edit My story, Skills, Work, Service, Values, and Connect here.
 - `styles.css`: colors, fonts, spacing, and mobile layout.
 - `mark.svg`: the tree favicon. The landscape illustration is inside `index.html`.
 - `.nojekyll`: tells GitHub Pages to serve the files directly.
@@ -13,7 +13,7 @@ Conrad Finos's personal website: his story, IT and cybersecurity skills, work ex
 
 In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, select **main** and **/ (root)**, then click **Save**.
 
-Expected address: https://conradfinos.github.io/FinosWebsite/
+Live address: https://conradfinos.github.io/FinosWebsite/
 
 ## Update the site
 

@@ -1,0 +1,5 @@
+# Keep local editor and operating-system files out of the public site.
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
